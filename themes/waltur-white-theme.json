@@ -1,0 +1,32 @@
+{
+    "name": "waltur",
+    "colors": {
+        
+        "editor.background": "#b7bec9",
+        "editor.foreground": "",
+        "editor.selectionBackground": "",
+        "editor.selectionHighlightBackground": "",
+        "editorLineNumber.foreground": "",
+        "editorGroupHeader.tabsBackground": "",
+        "editorWidget.background": "",
+        "editorWarning.foreground": "",
+        "editorError.foreground": "",
+        "editorOverviewRuler.border": "",
+        "editorGutter.addedBackground": "",
+        "editorGutter.deletedBackground": "",
+        "editorGutter.modifiedBackground": "",
+        "diffEditor.insertedTextBackground": "",
+        "diffEditor.insertedLineBackground": "",
+        "diffEditor.removedTextBackground": "",
+        "diffEditor.removedLineBackground": "",
+        "editorInlayHint.foreground": "",
+        "editorInlayHint.background": "",
+
+        "sideBar.background": "",
+        "sideBarTitle.foreground": "",
+        "sideBarSectionHeader.foreground": "",
+        "sideBarSectionHeader.background": ""
+
+
+    }
+}
